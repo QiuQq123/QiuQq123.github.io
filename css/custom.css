@@ -446,3 +446,24 @@ body {
 .recent-post-item:nth-child(even) .post_cover {
   border-radius: 0 18px 18px 0;
 }
+.recent-post-item .post_cover {
+  background: transparent !important;
+}
+/* 强制所有首页封面为极淡嫩芽绿渐变（图二效果） */
+.recent-post-item .post_cover {
+  background:
+    radial-gradient(circle at 75% 25%, rgba(255,255,255,0.92), transparent 55%),
+    linear-gradient(135deg, #f6fdf3 0%, #e6f6de 52%, #d7efd0 100%) !important;
+}
+
+.recent-post-item .post_cover img {
+  opacity: 0.35 !important;
+  mix-blend-mode: normal !important;
+  filter: saturate(0.7) brightness(1.08) !important;
+}
+
+/* 右侧缩略图也跟着淡 */
+.card-recent-post-item .thumbnail,
+.card-recent-post-item img {
+  filter: saturate(0.75) brightness(1.06);
+}
